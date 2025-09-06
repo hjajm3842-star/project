@@ -1,0 +1,594 @@
+@charset "UTF-8";
+/* أنماط CSS مخصصة */
+.navbar-brand,
+.text-info,
+.date {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e30f3 !important;
+}
+
+.text-hom {
+  font-weight: 700;
+  color: #1e30f3 !important;
+}
+
+body {
+  font-family: "Roboto", sans-serif; /* خط شائع يشبه الخط في الصورة */
+  background-color: #f8f9fa;
+}
+
+.masthead {
+  min-height: 75vh;
+  background-color: transparent;
+  color: #212529;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container {
+  max-width: 800px;
+}
+
+.custom-badge {
+  background-color: #3f51b5; /* لون أزرق بنفسجي مشابه */
+  color: white;
+  font-size: 0.9rem; /* حجم خط أصغر للشعار */
+  padding: 0.4rem 0.8rem; /* هوامش أصغر للشعار */
+}
+
+.masthead-heading {
+  font-size: 2rem; /* حجم خط أصغر للعنوان الرئيسي */
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 0.4rem;
+}
+
+.masthead-subheading {
+  font-size: 3.2rem; /* حجم خط أكبر للعنوان الفرعي */
+  font-weight: 700;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-image: linear-gradient(to right, #3f51b5, #e91e63); /* نفس تدرج الألوان */
+  margin-bottom: 1.2rem;
+}
+
+.custom-btn-primary {
+  background-color: #3f51b5; /* لون أزرق بنفسجي مشابه */
+  border-color: #3f51b5;
+  padding: 0.6rem 1.5rem; /* حجم أصغر قليلاً للزر */
+  font-size: 0.9rem;
+}
+
+.custom-btn-primary:hover {
+  background-color: #303f9f;
+  border-color: #303f9f;
+}
+
+.btn-outline-dark {
+  border-color: #212529;
+  color: #212529;
+  background-color: white;
+  padding: 0.6rem 1.5rem; /* حجم أصغر قليلاً للزر */
+  font-size: 0.9rem;
+}
+
+.btn-outline-dark:hover {
+  background-color: #e0e0e0;
+  color: #212529;
+}
+
+/* تكبير حجم الأزرار */
+.custom-button-size {
+  padding: 0.8rem 2rem; /* زيادة الهوامش الداخلية */
+  font-size: 1rem; /* حجم خط أكبر قليلاً للأزرار */
+}
+
+@media (min-width: 768px) {
+  .masthead-subheading {
+    font-size: 3.5rem;
+  }
+  .custom-button-size {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+  }
+}
+.page-section {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.gradient-text-about {
+  background-image: linear-gradient(to right, #6f42c1, #d63384); /* تدرج بنفسجي وردي مشابه */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.gradient-badge {
+  background: linear-gradient(to right, #6610f2, #e83e8c);
+  color: #FFFFFF;
+  padding: 2px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.lead {
+  font-size: 1.1rem;
+  font-weight: normal;
+  color: #6c757d;
+  margin-bottom: 2rem;
+}
+
+.text-muted {
+  color: #6c757d !important;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.social-buttons {
+  margin-top: 3rem !important;
+}
+
+.btn-social {
+  height: auto;
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important; /* إزالة أي هوامش داخلية */
+  border-radius: 0.5rem; /* إعادة إضافة انحناء بسيط إذا لزم الأمر */
+  background-color: transparent !important; /* جعل الخلفية شفافة */
+  color: #343a40; /* لون الأيقونات الافتراضي */
+  font-size: 2rem; /* حجم الأيقونات */
+  text-decoration: none !important;
+  border: none !important; /* إزالة أي حدود */
+}
+
+.btn-social:hover {
+  background-color: transparent !important;
+  border: none !important; /* إزالة أي حدود عند التhover أيضًا */
+}
+
+.btn-social i {
+  background-image: linear-gradient(to right, #6f42c1, #d63384); /* تدرج بنفسجي وردي */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  font-size: inherit;
+  line-height: 1;
+}
+
+.hom {
+  margin-top: 66px;
+}
+
+/* Media Query للشاشات الصغيرة (أقل من 768 بكسل) */
+@media (max-width: 767.98px) {
+  .card-body {
+    flex-direction: column; /* جعل العناصر عمودية */
+    align-items: stretch; /* تمديد العناصر أفقياً ليأخذ كل عنصر عرض الحاوية */
+    justify-content: center;
+  }
+  .info-container {
+    width: 100%; /* جعل الجزء الأيسر يأخذ العرض الكامل */
+    margin-bottom: 1rem; /* إضافة مساحة أسفل الجزء الأيسر */
+    display: flex;
+    flex-direction: column; /* ترتيب النصوص داخله عمودياً */
+    align-items: center; /* محاذاة النصوص لليسار */
+    padding: 1rem; /* زيادة التباعد الداخلي */
+  }
+  .description {
+    padding-left: 0; /* إزالة المسافة على اليسار */
+    margin-top: 0; /* إزالة المسافة العلوية */
+    text-align: left; /* التأكد من محاذاة النص لليسار */
+  }
+  .date,
+  .title,
+  .company,
+  .location {
+    font-size: 27px;
+  }
+}
+.card-container {
+  /* أنماط للحاوية الرئيسية للبطاقة، مثل الهوامش والتباعد */
+  margin-bottom: 52px; /* مثال لإضافة مساحة بين البطاقات */
+}
+
+.card {
+  /* أنماط للبطاقة نفسها، مثل لون الخلفية، الحدود، الزوايا المنحنية، الظل */
+  background-color: #f9f9f9; /* مثال لخلفية فاتحة */
+  border: 1px solid #eee; /* مثال لحد خفيف */
+  border-radius: 15px; /* مثال لزوايا منحنية */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* مثال لظل */
+}
+
+.card-body {
+  padding: 30px; /* مثال لتباعد داخلي للبطاقة */
+  display: flex; /* مثال لترتيب قسم المعلومات والوصف جنبًا إلى جنب */
+  gap: 20px; /* مثال للمسافة بين قسم المعلومات والوصف */
+}
+
+.info-container {
+  /* أنماط لقسم المعلومات (التاريخ، العنوان، الشركة، الموقع) */
+  flex: 6; /* مثال لجعل هذا القسم يأخذ جزءًا من المساحة المتاحة */
+  margin-top: 20px;
+}
+
+.date {
+  color: #555;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.company {
+  color: #777;
+  margin-bottom: -2px;
+  font-size: 19px;
+}
+
+.location {
+  color: #777;
+  font-size: 20px;
+}
+
+.description-container {
+  /* أنماط لقسم الوصف */
+  flex: 9; /* مثال لجعل هذا القسم يأخذ مساحة أكبر من قسم المعلومات */
+  color: #666;
+  line-height: 2.6;
+}
+
+.description {
+  margin-top: 0px;
+  margin-bottom: 0rem;
+}
+
+.text-homm {
+  color: #e21e80;
+  margin-top: 37px;
+  font-weight: 700;
+}
+
+.datee {
+  color: #e21e80;
+  font-size: 20px;
+}
+
+.locationn {
+  color: #555;
+  font-size: 20px;
+  margin-top: -17px;
+}
+
+.cont {
+  margin-bottom: 5px;
+}
+
+.skills-languages-container {
+  background-color: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 20px 36px rgba(18, 20, 9, 0.05); /* تعديل قيم الظل */
+  width: 100%;
+  max-width: 793px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.icon {
+  font-size: 1.5rem;
+  margin-left: 10px;
+  color: #8e44ad; /* لون بنفسجي مشابه */
+}
+
+.section-title h2 {
+  font-size: 1.7rem;
+  color: #333;
+  margin: 0;
+}
+
+.tags-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, auto)); /* لإنشاء صفوف من عناصر ذات عرض لا يقل عن 150px */
+  gap: 10px;
+}
+
+.tag {
+  background-color: #f0f0f0;
+  color: #555;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* يمكنك إضافة أنماط إضافية لتطابق الألوان والخطوط الدقيقة إذا لزم الأمر */
+/* ثم يأتي الميديا كويري */
+@media (max-width: 767.98px) {
+  .skills-languages-container {
+    flex-direction: column; /* لجعل العناصر رأسية على الشاشات الصغيرة */
+  }
+  /* قد تحتاج أيضًا إلى تعديل تنسيقات أخرى داخل الأقسام أو حاوية العلامات هنا للشاشات الصغيرة */
+  .section {
+    margin-bottom: 20px; /* لإضافة مساحة بين الأقسام على الشاشات الصغيرة */
+  }
+  .tags-container {
+    flex-direction: column; /* لجعل العلامات رأسية أيضًا على الشاشات الصغيرة إذا لزم الأمر */
+  }
+  .tag {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}
+.footer {
+  background-color: #fff; /* أو أي لون خلفية تريده */
+  padding: 20px 0; /* تباعد داخلي علوي وسفلي */
+  width: 100%; /* لجعل الفوتر بعرض كامل */
+}
+
+.footer .container {
+  max-width: 1200px; /* أو أي عرض أقصى تريده للمحتوى داخل الفوتر */
+  margin: 0 auto; /* لتوسيط محتوى الفوتر إذا كان له عرض أقصى */
+  padding: 0 15px; /* تباعد داخلي على الجانبين */
+}
+
+.footer .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer .col-auto {
+  /* أنماط للأعمدة الصغيرة */
+}
+
+.footer .text-muted {
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+.footer a {
+  color: #343a40;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer .small {
+  font-size: 0.875rem;
+}
+
+.icon {
+  background-image: linear-gradient(to right, #6f42c1, #d63384); /* تدرج بنفسجي وردي مشابه */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.project-card {
+  display: flex;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin: 20px auto; /* لتوسيط البطاقة بعد تغيير العرض */
+  width: 70%; /* تقليل العرض إلى 70% */
+}
+
+.text-content {
+  flex: 1; /* يأخذ المساحة المتبقية */
+  padding: 20px;
+}
+
+.image-placeholder {
+  width: 321px;
+  height: 340px;
+  background-color: #444; /* لون رمادي للصورة البديلة */
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2em;
+}
+
+h3 {
+  font-weight: 700;
+  font-size: 33px;
+}
+
+@media (max-width: 786.98px) {
+  .project-card {
+    flex-direction: column;
+  }
+}
+.project-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.image-placeholder {
+  background-color: #444;
+  color: #fff;
+  display: flex; /* احتفظ بهذا لجعل النص متوسطًا داخل مربع الصورة */
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2em;
+}
+
+.projectt {
+  border-radius: 10px;
+  background-image: linear-gradient(to right, #6f42c1, #d63384); /* تدرج بنفسجي وردي مشابه */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  color: white; /* لجعل النص يظهر بوضوح على الخلفية الداكنة */
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* زيادة المسافة بين النص والزر قليلاً */
+}
+
+.rom {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 0; /* إزالة أي مسافة إضافية أسفل النص */
+}
+
+.projectt {
+  border-radius: 10px;
+  background-image: linear-gradient(to right, #6f42c1, #d63384); /* تدرج بنفسجي وردي مشابه */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  color: white; /* لجعل النص يظهر بوضوح على الخلفية الداكنة */
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* زيادة المسافة بين النص والزر قليلاً */
+}
+
+.rom {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 0; /* إزالة أي مسافة إضافية أسفل النص */
+}
+
+.btnn {
+  font-size: 24px; /* تصغير حجم خط الزر */
+  padding: 15px 30px; /* إضافة بعض التباعد الداخلي للزر */
+  border: rgb(209, 204, 204) solid 1px; /* إضافة حدود رمادية فاتحة للزر */
+  border-radius: 5px;
+  background-image: linear-gradient(to right, #6f42c1, #d63384); /* تدرج بنفسجي وردي مشابه */
+  color: white; /* تغيير لون النص إلى الأبيض ليناسب الخلفية */
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* إضافة تأثير انتقال سلس عند التhover */
+}
+
+.btnn:hover {
+  background: #fcf6f6; /* لون أبيض فاتح عند التhover */
+  text-decoration: none;
+}
+
+@media (max-width: 786.98px) {
+  .rom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+  }
+}
+.contact-form {
+  background-color: #f9f9f9; /* لون خلفية النموذج */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 548px; /* يمكنك تعديل العرض حسب الحاجة */
+  margin: 20px auto; /* لتوسيط النموذج أفقياً */
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* لجعل الحجم يشمل الحواف والPadding */
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+button[type=submit] {
+  background-color: #8a6cff; /* لون زر الإرسال (بنفسجي مشابه) */
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+button[type=submit]:hover {
+  background-color: #7556e6; /* لون أغمق عند التhover */
+}
+
+@media (max-width: 786.98px) {
+  .contact-form {
+    width: 100%;
+    height: 100%;
+    font-size: 10px;
+  }
+}
+@media (max-width: 786.98px) {
+  .footer,
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+  }
+}/*# sourceMappingURL=main.css.map */
